@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智能外卖柜</string>
+    <string name="temperature">温度</string>
+    <string name="humidity">湿度</string>
+    <string name="item_status">物品状态</string>
+    <string name="lock_control">开锁控制</string>
+    <string name="has_item">有物品</string>
+    <string name="empty">空</string>
+    <string name="lock_open">已开锁</string>
+    <string name="lock_closed">已关锁</string>
+    <string name="unlock">开锁</string>
+    <string name="lock">关锁</string>
+    <string name="refreshing">刷新中…</string>
+    <string name="history_chart">历史数据</string>
+    <string name="connection_status">连接状态</string>
+    <string name="connected">已连接</string>
+    <string name="disconnected">未连接</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_percent">%</string>
+</resources>

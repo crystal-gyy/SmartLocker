@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple lock icon for smart locker app -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 L54,28 C66.15,28 76,37.85 76,50 L76,58 L80,58 C82.21,58 84,59.79 84,62 L84,80 C84,82.21 82.21,84 80,84 L28,84 C25.79,84 24,82.21 24,80 L24,62 C24,59.79 25.79,58 28,58 L32,58 L32,50 C32,37.85 41.85,28 54,28 Z M54,34 C45.16,34 38,41.16 38,50 L38,58 L70,58 L70,50 C70,41.16 62.84,34 54,34 Z M54,66 C51.79,66 50,67.79 50,70 L50,72 C50,74.21 51.79,76 54,76 C56.21,76 58,74.21 58,72 L58,70 C58,67.79 56.21,66 54,66 Z"/>
+</vector>
